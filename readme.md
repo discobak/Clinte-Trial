@@ -25,7 +25,7 @@ Baixe o `ClinteTrialSetup.exe` em [Releases](../../releases) e execute.
 - As ações no PC são limitadas (agente enxuto)
 - A edição de vídeo completa pelo VN Video Editor é do Clinte completo
 - Sem tela de Ajustes nesta edição
-- Os limites são do provedor grátis e voltam sozinhos (o diário reinicia à meia-noite UTC)
+- Os limites são do VPS e voltam sozinhos (o diário reinicia à meia-noite UTC)
 
 ## Privacidade
 
@@ -35,6 +35,4 @@ As conversas ficam salvas no seu computador. As mensagens são enviadas ao prove
 
 IA pode errar, inclusive ao mexer em arquivos. Revise antes de confiar em algo destrutivo.
 
-## Licença
 
-Veja o arquivo [LICENSE](LICENSE) deste repositório.
